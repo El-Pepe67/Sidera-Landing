@@ -1,9 +1,16 @@
 name: probe
-on: workflow_dispatch
+on: push
 permissions:
   contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - run: echo ok
+      - uses: actions/checkout@v4
+      - run: |
+          date -u > actions-probe.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add actions-probe.txt
+          git commit -m "chore: probe de Actions"
+          git push

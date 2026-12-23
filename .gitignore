@@ -1,0 +1,17 @@
+# Solicitudes del formulario y secretos (nunca al repositorio)
+data/
+.env
+.env.*
+
+# Dependencias y registros
+node_modules/
+*.log
+*.pid
+
+# Copias internas de seguridad y capturas de pruebas (fuera del repositorio)
+backup/
+shots/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
